@@ -1,0 +1,5 @@
+
+# Local env files, including names with stray trailing characters
+.env
+.env.local*
+.env*.local*
